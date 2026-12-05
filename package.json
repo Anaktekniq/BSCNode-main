@@ -1,0 +1,48 @@
+{
+  "name": "BSC PROJECT",
+  "version": "1.0.0",
+  "description": "Cella - Tempek.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^2.0.2",
+    "session-file-store": "^1.5.0",
+    "socket.io": "^4.8.1",
+    "systeminformation": "^5.23.5"
+  },
+  "bin": {
+    "BSC": "bin/BSC"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rizkaalt/CellaNode.git"
+  },
+  "keywords": [
+    "termux",
+    "android",
+    "dashboard",
+    "server",
+    "pm2",
+    "self-hosted"
+  ]
+}
+
+    "dashboard",
+    "server",
+    "pm2",
+    "self-hosted"
+  ]
+}
+
+}
